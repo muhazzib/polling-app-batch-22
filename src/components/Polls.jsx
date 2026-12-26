@@ -38,6 +38,10 @@ const Polls = () => {
   useEffect(() => {
     const unsubscribe = onValue(ref(db, "polls"), (snapshot) => {
       const data = snapshot.val() || {};
+
+      console.log(data);
+
+
       const pollKeys = Object.keys(data);
       const tranformedData = pollKeys.map((pollKey) => {
         const optionKeys = Object.keys(data[pollKey].options);
