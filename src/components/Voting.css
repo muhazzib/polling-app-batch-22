@@ -1,0 +1,10 @@
+
+fieldset {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+fieldset label {
+  display: block;
+  margin: 8px 0;
+}

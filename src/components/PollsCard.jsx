@@ -1,5 +1,7 @@
 import PollResult from './PollResult';
+import Voting from './Voting';
 import './PollsCard.css';
+import './Voting.css';
 
 const PollsCard = ({ poll, alreadyVotedPolls, onChangeVote }) => {
   return (
@@ -8,23 +10,11 @@ const PollsCard = ({ poll, alreadyVotedPolls, onChangeVote }) => {
 
       <PollResult poll={poll} />
 
-      
-      <fieldset
-        disabled={alreadyVotedPolls[poll.id]}
-        onChange={(e) => onChangeVote(e, poll.id)}
-      >
-        <legend>{poll.title}</legend>
-        {poll.options.map((option) => (
-          <label key={`${poll.id}-${option.id}`}>
-            <input
-              type="radio"
-              value={option.id}
-              defaultChecked={alreadyVotedPolls[poll.id] === option.id}
-            />
-            <span>{option.value}</span>
-          </label>
-        ))}
-      </fieldset>
+      <Voting
+        poll={poll}
+        alreadyVotedPolls={alreadyVotedPolls}
+        onChangeVote={onChangeVote}
+      />
     </div>
   );
 };
