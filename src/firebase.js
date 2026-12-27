@@ -1,16 +1,17 @@
 import { initializeApp } from "firebase/app";
 import { getDatabase } from "firebase/database";
 
+// Your web Polling app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAcEBwrWc7Oj_gQReRvW6b5bQ1UuV8QiN4",
-  authDomain: "smit-batch-22.firebaseapp.com",
-  databaseURL: "https://smit-batch-22-default-rtdb.firebaseio.com",
-  projectId: "smit-batch-22",
-  storageBucket: "smit-batch-22.firebasestorage.app",
-  messagingSenderId: "998985140080",
-  appId: "1:998985140080:web:a8c004eaeb6c9d7a68b1b5",
-  measurementId: "G-YCD11HXKNM"
+  apiKey: "AIzaSyBlzwn96sGdbL4zOYVw-LmVzKE82MIFmuI",
+  authDomain: "polling-app-85587.firebaseapp.com",
+  databaseURL: "https://polling-app-85587-default-rtdb.firebaseio.com",
+  projectId: "polling-app-85587",
+  storageBucket: "polling-app-85587.firebasestorage.app",
+  messagingSenderId: "1059217841304",
+  appId: "1:1059217841304:web:d24fb49b9db7ec439a04ed"
 };
+
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
